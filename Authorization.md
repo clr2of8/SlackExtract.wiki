@@ -2,7 +2,7 @@
 
 ## From Chrome on Windows Using Chrome Itself
 
-You can download a [demo video here](https://github.com/clr2of8/SlackExtract/blob/master/imgs/dCookie.mp4?raw=true) showing how to manually extract the *dCookie* value from Chrome via the Chrome Settings menu.
+You can download a [demo video here](https://github.com/clr2of8/SlackExtract/blob/master/imgs/dCookie.mp4?raw=true) showing how to manually extract the *dCookie* value from Chrome via the Chrome Settings menu. Other browsers provide functionality for viewing the cookies as well, but you'll have to google that one on your own.
 
 ## From Chrome on Windows using PowerShell
 
